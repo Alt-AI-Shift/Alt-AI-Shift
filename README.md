@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ PLAYER: YOUR NAME
+# ⚔️ PLAYER: ALT AI SHIFT
 ### `CLASS: Builder · Maker · Shipper` &nbsp;|&nbsp; `LVL 27` &nbsp;|&nbsp; `GUILD: YOUR-ORG`
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=for-the-badge)
@@ -32,11 +32,9 @@
 ### 📊 CORE STATS
 
 ```
-HP   ▰▰▰▰▰▰▰▰▰▱  90
-ATK  ▰▰▰▰▰▰▰▰▱▱  80
-DEF  ▰▰▰▰▰▰▰▱▱▱  70
-INT  ▰▰▰▰▰▰▰▰▰▰  100
-LUK  ▰▰▰▰▰▱▱▱▱▱  50
+REPOS      ▰▰▰▰▰▰▰▰▱▱  8 public
+FOLLOWERS  ▱▱▱▱▱▱▱▱▱▱  0
+ACCOUNT    ▰▰▰▰▰▰▱▱▱▱  joined Sep 2025
 ```
 
 </td>
